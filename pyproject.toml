@@ -18,7 +18,7 @@ packages = ["angle_grinders"]
 dev = ["pytest>=8.0.0", "testplan"]
 
 [tool.uv.sources]
-testplan = { git = "https://github.com/xag/testplan", rev = "fe886041c5c20d03d6b8f07137836572e0155e03" }
+testplan = { git = "https://github.com/xag/testplan", rev = "454510aaf68956c5debfb983cdfa6b59cacac8d2" }
 # Pinned by full rev, always, and to the same quern as furniture-design: uv accepts one URL
 # per distribution across a resolution.
 quern = { git = "https://github.com/xag/quern", rev = "07eff6efc0625ee0613a083095db4e6b75be7284" }

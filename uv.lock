@@ -26,7 +26,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "pytest", specifier = ">=8.0.0" },
-    { name = "testplan", git = "https://github.com/xag/testplan?rev=fe886041c5c20d03d6b8f07137836572e0155e03" },
+    { name = "testplan", git = "https://github.com/xag/testplan?rev=454510aaf68956c5debfb983cdfa6b59cacac8d2" },
 ]
 
 [[package]]
@@ -619,7 +619,7 @@ wheels = [
 [[package]]
 name = "testplan"
 version = "0.1.0"
-source = { git = "https://github.com/xag/testplan?rev=fe886041c5c20d03d6b8f07137836572e0155e03#fe886041c5c20d03d6b8f07137836572e0155e03" }
+source = { git = "https://github.com/xag/testplan?rev=454510aaf68956c5debfb983cdfa6b59cacac8d2#454510aaf68956c5debfb983cdfa6b59cacac8d2" }
 dependencies = [
     { name = "pytest" },
 ]
